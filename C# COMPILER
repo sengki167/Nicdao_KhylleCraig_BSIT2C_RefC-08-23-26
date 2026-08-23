@@ -1,0 +1,23 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text.RegularExpressions;
+
+namespace HelloWorld
+{
+	public class Program
+	{
+		public static void Main(string[] args)
+		{
+			int Age = 19;
+			string Name = "Khylle";
+			bool Student = true;
+			double Allowance = 1500;
+
+			Console.WriteLine($"Age: {Age}");
+			Console.WriteLine($"Name: {Name}");
+			Console.WriteLine($"Student: {Student}");
+			Console.WriteLine($"Allowance: {Allowance}");
+		}
+	}
+}
